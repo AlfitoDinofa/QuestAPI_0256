@@ -7,7 +7,7 @@ interface RepositoryDataSiswa {
 
 class JaringanRepositoryDataSiswa(
     private val serviceApiSiswa: ServiceApiSiswa
-) : RepositoryDataSiswa {
+) : RepositoryDataSiswa  {
     override suspend fun getDataSiswa(): List<DataSiswa> =
         serviceApiSiswa.getSiswa()
 
