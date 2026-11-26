@@ -51,4 +51,3 @@ class AplikasiDataSiswa : Application() {
         this.container = DefaultContainerApp()
     }
 }
-```[cite: 11]
