@@ -12,5 +12,10 @@
     <string name="delete">Hapus</string>
     <string name="update">Edit</string>
     <string name="detail_siswa">Detail Siswa</string>
+    <string name="edit_siswa">Edit Siswa</string>
+    <string name="ni">Tidak</string>
+    <string name="retry">Retry</string>
+    <string name="gagal">Gagal</string>
+    <string name="laoding">Loading..</string>
 
 </resources>
