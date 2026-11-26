@@ -3,5 +3,5 @@
     <dimen name="oadding_small">8dp</dimen>
     <dimen name="oadding_medium">16dp</dimen>
     <dimen name="oadding_large">28dp</dimen>
-
+    <dimen name="oadding_extra_large">32dp</dimen>
 </resources>
